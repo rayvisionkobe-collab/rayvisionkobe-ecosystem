@@ -25,6 +25,7 @@ rayvisionkobe-ecosystem/
     business-plan-2026-11.md  # 事業計画書の全文（正本）
   tech-stack.md  # 技術記録（走査済み）
   ecosystem-progress.md  # このファイル
+  PROJECTS-Local-Ai-Ecosystem.md  # Projects の雛形・初期 Issue 一覧
 ```
 
 Projects「ローカルAIエコシステム」：
